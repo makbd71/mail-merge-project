@@ -14,3 +14,4 @@ invited_names = ["Aang","Zuko","Appa","Katara","Sokka","Momo","Uncle Iroh","Toph
 for i in invited_names:
     letter_requested = Letter(i)
     letter_requested.save()
+    print()
