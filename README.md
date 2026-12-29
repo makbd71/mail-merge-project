@@ -26,7 +26,7 @@ It is based on the mail merge project from the 100 Days of Python course. The sa
    ```
 
    ```
-   python sing_for_loop.py
+   python using_for_loop.py
    ```
 
 Each one creates 8 letters, such as `letter_for_Aang.txt`, in the folder you run it from.
