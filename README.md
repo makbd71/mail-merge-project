@@ -9,7 +9,7 @@ It is based on the mail merge project from the 100 Days of Python course. The sa
 | File | What it does |
 |---|---|
 | `Create letter.py` | Class version. Each `Letter` object writes and saves its own letter. |
-| `sing_for_loop.py` | `for` loop version. Uses `replace()` to put each name in the letter. |
+| `using_for_loop.py` | `for` loop version. Uses `replace()` to put each name in the letter. |
 | `starting_letter.txt.py` | An early draft. It is not finished and does not run. |
 | `main.py` | The task instructions from the course |
 | `Input/Letters/starting_letter.txt` | The letter template from the course |
