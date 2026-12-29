@@ -52,6 +52,3 @@ Angela
 - The names and the letter are typed inside the code. The programs do not read the `Input` files yet.
 - New letters are not saved in `Output/ReadyToSend`. They have to be moved there.
 
-## Author
-
-Mohammad Anowarul Kabir: [GitHub](https://github.com/makbd71)
